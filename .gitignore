@@ -1,0 +1,22 @@
+# Created by https://www.toptal.com/developers/gitignore/api/windows,macos,intellij+all,gradle
+
+### Gradle ###
+.gradle
+build/
+
+### IntelliJ+all ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+
+### Windows ###
+Thumbs.db
+ehthumbs.db
+Desktop.ini
